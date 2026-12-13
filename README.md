@@ -1,5 +1,7 @@
 ﻿# Executive Consulting & Bio Links Templates
 
+![Executive Consulting Preview](./site/assets/banner-diagnostico.jpg)
+
 Modern, high-conversion static web templates built for business strategists, mentors, and high-ticket consultants.
 
 ## Included Templates
@@ -11,3 +13,4 @@ Open site/index.html or links/index.html in your browser and replace text/images
 
 ## License
 MIT License.
+
